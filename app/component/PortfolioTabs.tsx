@@ -17,7 +17,31 @@ interface PortfolioData {
 }
 
 const portfolioData: PortfolioData = {
-  WordPress: [
+  "PHP/WordPress": [
+    {
+      name: "agb",
+      description: "Custom WordPress Theme Development",
+      url: "https://agb.life",
+      techStack: [
+        "WordPress, Sage 10,  ACF with custom Gutenberg Blocks",
+        "Performance optimization and AODA/WCAG 2.1 AA compliance, Collaborative custom block development and organized CSS structure",
+      ],
+      image: "/images/agb.webp",
+      borderColor: "#21759B",
+      gradient: "linear-gradient(145deg, #21759B, #000)",
+    },
+    {
+      name: "Dejero",
+      description: "Custom WordPress Theme Development",
+      url: "https://www.dejero.com",
+      techStack: [
+        "WordPress, Sage 10, ACF Pro with modern PHP architecture",
+        "Custom Gutenberg Blocks development with Tailwind CSS styling",
+      ],
+      image: "/images/dejero.webp",
+      borderColor: "#464646",
+      gradient: "linear-gradient(195deg, #7C3AED, #000)",
+    },
     {
       name: "Verra",
       description: "Custom WordPress Theme Development",
@@ -43,18 +67,6 @@ const portfolioData: PortfolioData = {
       gradient: "linear-gradient(145deg, #21759B, #000)",
     },
     {
-      name: "Dejero",
-      description: "Custom WordPress Theme Development",
-      url: "https://www.dejero.com",
-      techStack: [
-        "WordPress, Sage 10, ACF Pro with modern PHP architecture",
-        "Custom Gutenberg Blocks development with Tailwind CSS styling",
-      ],
-      image: "/images/dejero.webp",
-      borderColor: "#464646",
-      gradient: "linear-gradient(195deg, #7C3AED, #000)",
-    },
-    {
       name: "WineOpeners",
       description: "Woocommerce Website Development",
       url: "https://wineopeners.ca/",
@@ -63,6 +75,30 @@ const portfolioData: PortfolioData = {
         "Woocommerce feature development",
       ],
       image: "/images/wine.webp",
+      borderColor: "#464646",
+      gradient: "linear-gradient(195deg, #7C3AED, #000)",
+    },
+    {
+      name: "VersaBank",
+      description: "WordPress Development with Page Builder",
+      url: "https://ca.versabank.com/",
+      techStack: [
+        "Full-site build with Elementor Pro, custom styling, and responsive layout",
+        "REST API connection, Custom Elementor widgets and responsive design",
+      ],
+      image: "/images/versabank.webp",
+      borderColor: "#464646",
+      gradient: "linear-gradient(195deg, #7C3AED, #000)",
+    },
+    {
+      name: "Whitney",
+      description: "WordPress Development with Page Builder",
+      url: "https://whitneyres.com/",
+      techStack: [
+        "WordPress, Elementor Pro, ACF Pro with modern PHP architecture",
+        "Elementor Pro-based layout design with custom widget configuration and mobile optimization",
+      ],
+      image: "/images/whitneyres.webp",
       borderColor: "#464646",
       gradient: "linear-gradient(195deg, #7C3AED, #000)",
     },
@@ -101,6 +137,30 @@ const portfolioData: PortfolioData = {
       image: "/images/faco.webp",
       borderColor: "#0073AA",
       gradient: "linear-gradient(210deg, #0073AA, #000)",
+    },
+    {
+      name: "Elora Centre for the Arts",
+      description: "WordPress Development with Page Builder",
+      url: "https://eloracentreforthearts.ca/",
+      techStack: [
+        "WordPress, Elementor Pro, ACF Pro with modern PHP architecture collaborative development",
+        "Cross-team development with structured component handoff and consistent codebase management",
+      ],
+      image: "/images/ecfta.webp",
+      borderColor: "#464646",
+      gradient: "linear-gradient(195deg, #7C3AED, #000)",
+    },
+    {
+      name: "Elora Fergus Studio Tour",
+      description: "WordPress Development with Kadence Builder",
+      url: "https://elorafergusstudiotour.com",
+      techStack: [
+        "WordPress, ACF, Kadence Pro with custom block patterns",
+        "Full-site editing with reusable block patterns and tailored theme customization",
+      ],
+      image: "/images/eloragergus.webp",
+      borderColor: "#464646",
+      gradient: "linear-gradient(195deg, #7C3AED, #000)",
     },
   ],
   Laravel: [
@@ -184,7 +244,7 @@ const portfolioData: PortfolioData = {
 };
 
 const PortfolioTabs: React.FC = () => {
-  const [activeTab, setActiveTab] = useState<string>("WordPress");
+  const [activeTab, setActiveTab] = useState<string>("PHP/WordPress");
 
   const tabs = Object.keys(portfolioData);
 

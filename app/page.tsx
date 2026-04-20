@@ -96,7 +96,7 @@ export default function Home() {
           transition={{ duration: 0.8, delay: 0.5, ease: "easeOut" }}
           style={{ transformOrigin: "left" }}
         ></motion.div>
-        <div className="header-container flex justify-start items-center px-4 sm:px-6 lg:px-10 max-w-[1800px] mx-auto overflow-hidden">
+        <div className="header-container relative flex justify-start items-center px-4 sm:px-6 lg:px-10 max-w-[1800px] mx-auto overflow-hidden">
           <motion.div
             className="header-logo-box bg-black light-bg relative mr-2"
             initial={{ x: -50, opacity: 0 }}
@@ -203,7 +203,30 @@ export default function Home() {
                   ></div>
                 </motion.button>
               </nav>
+              <div className="absolute top-[10px] right-4 sm:right-6 lg:right-[315px] hidden lg:flex items-center h-[58px] gap-4 bg-white/40 dark:bg-black/30 backdrop-blur-md px-5 rounded-full border border-white/20 dark:border-gray-700/50 shadow-sm z-30">
+                  <motion.a
+                    href="https://github.com/ChrisToronto-dev"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-gray-700 hover:text-black dark:text-gray-300 dark:hover:text-white transition-colors"
+                    whileHover={{ scale: 1.1 }}
+                    whileTap={{ scale: 0.95 }}
+                  >
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                  </motion.a>
+                  <motion.a
+                    href="https://www.linkedin.com/in/chris0320"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-gray-700 hover:text-black dark:text-gray-300 dark:hover:text-white transition-colors"
+                    whileHover={{ scale: 1.1 }}
+                    whileTap={{ scale: 0.95 }}
+                  >
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                  </motion.a>
+                </div>
             </motion.div>
+
 
             {/* Mobile Hamburger Button */}
             <motion.button
@@ -241,6 +264,8 @@ export default function Home() {
               </motion.svg>
             </motion.button>
           </div>
+
+
         </div>
       </motion.header>
 
@@ -268,15 +293,17 @@ export default function Home() {
           <div className="w-full max-w-[1800px] px-4 sm:px-6 lg:px-10 m-auto">
             <div className="flex flex-col lg:flex-row justify-between gap-6 lg:gap-2.5 min-h-screen lg:min-h-[700px] h-screen lg:h-[95vh]">
               <div className="hero-left relative max-w-full w-full h-1/2 lg:h-full rounded-2xl lg:rounded-4xl flex items-end order-2 lg:order-1">
+
                 <Balatro
                   color={[0.5, 0.7, 1]}
                   mouseReact={true}
                   amplitude={0.1}
                   speed={1.0}
                 />
-                <div className="content-box absolute pt-4 sm:pt-5 pr-4 sm:pr-5 left-0 max-w-full lg:max-w-1/2 w-full bg-black light-bg h-30 lg:h-60 rounded-tr-2xl sm:rounded-tr-[30px] flex items-center lg:items-start">
-                  <h2 className="text-white font-bold text-xl sm:text-xl lg:text-2xl light-text-gray leading-tigh relative top-10 md:top-0">
-                    Focused on scalable, pixel-perfect web application builds
+                <div className="content-box absolute bottom-[-1px] pt-6 pb-6 pr-4 sm:pr-5 left-0 max-w-full lg:max-w-3/4 w-full bg-black light-bg h-auto min-h-[140px] lg:h-60 lg:pb-0 lg:pt-8 rounded-tr-2xl sm:rounded-tr-[30px] flex items-center lg:items-start">
+                  <h2 className="text-white font-bold text-xl sm:text-xl lg:text-2xl light-text-gray leading-tight relative">
+                    <small className="text-base lg:text-lg text-gray-300 dark:text-gray-400 block mb-1">Hi, my name is Chris Lee</small>
+                    I build fast, scalable websites that look great and perform even better.
                   </h2>
                   <svg
                     className="svg-corner corner-content-box-two top-[-30px] absolute -rotate-90"
@@ -331,7 +358,7 @@ export default function Home() {
                   </a>
                 </div>
               </div>
-              <div className="hero-right flex flex-col justify-center lg:justify-normal gap-6 lg:gap-2.5 items-center h-full flex-grow relative order-1 lg:order-2 py-8 lg:py-0">
+              <div className="hero-right flex flex-col justify-center lg:justify-normal gap-6 lg:gap-2.5 items-center lg:h-full flex-grow relative order-1 lg:order-2 py-8 lg:py-0">
                 <div className="profile-img relative w-40 sm:w-48 lg:w-64 aspect-square rounded-full border-4 border-white shadow-2xl">
                   <NextImage
                     src="/images/portrait.webp"
@@ -340,7 +367,7 @@ export default function Home() {
                     className="rounded-full border-1 border-black"
                   />
                 </div>
-                <div className="swiper-box w-full max-w-sm lg:w-64 h-full rounded-2xl sm:rounded-[30px]">
+                <div className="swiper-box w-full max-w-sm lg:w-64 lg:h-full rounded-2xl sm:rounded-[30px]">
                   <Swiper
                     spaceBetween={50}
                     slidesPerView={1}
@@ -372,8 +399,7 @@ export default function Home() {
                       </div>
 
                       <p className="text-sm sm:text-base py-5 lg:py-0">
-                        Developed over 30 websites using WordPress, Laravel,
-                        Vue.js, and React
+30+ websites shipped across WordPress, Laravel, Vue, and React — and counting
                       </p>
                     </SwiperSlide>
                     <SwiperSlide className="flex flex-col items-center justify-center text-center">
@@ -548,12 +574,14 @@ export default function Home() {
                   </motion.h3>
                   <div className="flex flex-wrap gap-3">
                     {[
+                      "PHP",
                       "WordPress",
                       "Laravel",
-                      "PHP",
+                      "AODA / WCAG 2.1",
                       "Elementor Pro",
                       "Sage 10",
                       "JavaScript (ES6+)",
+                      "Git",
                       "HTML5",
                       "SASS",
                       "MySQL",
@@ -586,13 +614,12 @@ export default function Home() {
                   </motion.h3>
                   <div className="flex flex-wrap gap-3">
                     {[
-                      "MVC",
-                      "GraphQL",
                       "React.js",
                       "Next.js",
                       "Node.js",
                       "TypeScript",
-                      "Git",
+                      "MVC",
+                      "GraphQL",
                       "Gulp",
                     ].map((skill) => (
                       <div
@@ -748,10 +775,10 @@ export default function Home() {
                 {/* The Coding Bull */}
                 <div className="relative">
                   {/* Timeline dot */}
-                  <div className="absolute -left-2 top-8 w-4 h-4 bg-purple-500 rounded-full border-4 border-white dark:border-gray-900 hidden lg:block"></div>
+                  <div className="absolute -left-2 top-8 w-4 h-4 bg-blue-500 rounded-full border-4 border-white dark:border-gray-900 hidden lg:block"></div>
                   <div className="lg:ml-12 p-6 lg:p-8 rounded-2xl bg-white dark:bg-gray-800 shadow-lg hover:shadow-xl transition-shadow duration-300 border border-gray-100 dark:border-gray-700">
                     <div className="flex items-start gap-4 mb-4">
-                      <div className="w-12 h-12 bg-gradient-to-r from-purple-500 to-pink-600 rounded-lg flex items-center justify-center flex-shrink-0">
+                      <div className="w-12 h-12 bg-gradient-to-r from-blue-500 to-green-600 rounded-lg flex items-center justify-center flex-shrink-0">
                         <span className="text-white font-bold text-lg">A</span>
                       </div>
                       <div>
